@@ -24,6 +24,10 @@
     "3D-03": {
       "title": "HPH — Hiking Poles Holder",
       "desc": "System do mocowania kijków trekkingowych do plecaka składający się z uchwytu z motywem górskim (warstwa 0.12 mm) i elastycznego paska (warstwa 0.20 mm). Całość drukowana z wytrzymałego TPU, wygodna w obsłudze nawet w rękawiczkach."
+    },
+    "DEV-01": {
+      "title": "SN Garmin Watch Faces",
+      "desc": "Kolekcja autorskich tarcz na zegarki Garmin AMOLED pisanych w Monkey C (Connect IQ): minimalistyczna SN Minimal oraz karbonowa SN Carbon dla Forerunner 970 z laserowym sekundnikiem po obwodzie, animowanym EKG, wskaźnikiem stresu LED i trybem AOD."
     }
   },
   "consent": {
