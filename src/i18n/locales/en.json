@@ -24,6 +24,10 @@
     "3D-03": {
       "title": "HPH — Hiking Poles Holder",
       "desc": "A backpack attachment system for trekking poles consisting of a durable holder with a mountain motif (0.12 mm layer height) and a flexible strap (0.20 mm layer height). Printed in weather-resistant TPU and glove-friendly."
+    },
+    "DEV-01": {
+      "title": "SN Garmin Watch Faces",
+      "desc": "A collection of custom Garmin AMOLED watch faces built with Monkey C (Connect IQ): the minimalist SN Minimal and the carbon-fiber SN Carbon for Forerunner 970 featuring a perimeter laser second indicator, animated ECG, LED stress gauge, and AMOLED-safe AOD."
     }
   },
   "consent": {

@@ -22,5 +22,13 @@
     "tags": ["TPU", "Hiking", "Outdoor", "MakerWorld"],
     "link": "https://makerworld.com/pl/models/1360025-hph-hiking-poles-holder#profileId-1404489",
     "image": "https://makerworld.bblmw.com/makerworld/model/USc7b207c2a10f76/design/2025-04-27_00b0a4d0433b08.jpg?x-oss-process=image%2Fformat%2Cwebp"
+  },
+  {
+    "id": "DEV-01",
+    "titleKey": "projects.DEV-01.title",
+    "descKey": "projects.DEV-01.desc",
+    "tags": ["Garmin", "Connect IQ", "Monkey C", "AMOLED"],
+    "link": "https://github.com/sebastian-nasuta/sn-garmin-watchface",
+    "image": "/images/sn-garmin-watchfaces.webp"
   }
 ]
