@@ -28,6 +28,10 @@
     "DEV-01": {
       "title": "SN Garmin Watch Faces",
       "desc": "A collection of custom Garmin AMOLED watch faces built with Monkey C (Connect IQ): the minimalist SN Minimal and the carbon-fiber SN Carbon for Forerunner 970 featuring a perimeter laser second indicator, animated ECG, LED stress gauge, and AMOLED-safe AOD."
+    },
+    "DEV-02": {
+      "title": "SN Loyalty Cards",
+      "desc": "A minimalist, 100% offline loyalty card and barcode viewer for Garmin AMOLED watches supporting EAN-13, Code 128, and QR codes. No accounts or third-party servers — configured directly in native Connect IQ settings with UP/DOWN switching and Glance View."
     }
   },
   "consent": {

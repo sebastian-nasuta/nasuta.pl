@@ -28,6 +28,10 @@
     "DEV-01": {
       "title": "SN Garmin Watch Faces",
       "desc": "Kolekcja autorskich tarcz na zegarki Garmin AMOLED pisanych w Monkey C (Connect IQ): minimalistyczna SN Minimal oraz karbonowa SN Carbon dla Forerunner 970 z laserowym sekundnikiem po obwodzie, animowanym EKG, wskaźnikiem stresu LED i trybem AOD."
+    },
+    "DEV-02": {
+      "title": "SN Loyalty Cards",
+      "desc": "Minimalistyczna, w 100% offline aplikacja na zegarki Garmin AMOLED do wyświetlania kart lojalnościowych (EAN-13, Code 128 i QR Code). Bez kont i zewnętrznych stron — konfiguracja wyłącznie w ustawieniach Connect IQ, przełączanie kart przyciskami UP/DOWN i natywny Glance View."
     }
   },
   "consent": {

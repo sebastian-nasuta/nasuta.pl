@@ -30,5 +30,13 @@
     "tags": ["Garmin", "Connect IQ", "Monkey C", "AMOLED"],
     "link": "https://github.com/sebastian-nasuta/sn-garmin-watchface",
     "image": "/images/sn-garmin-watchfaces.webp"
+  },
+  {
+    "id": "DEV-02",
+    "titleKey": "projects.DEV-02.title",
+    "descKey": "projects.DEV-02.desc",
+    "tags": ["Garmin", "Connect IQ", "Monkey C", "Offline"],
+    "link": "https://apps.garmin.com/apps/01540705-9861-4ab2-88c9-fab9ee4e434c",
+    "image": "/images/sn-loyalty-cards.webp"
   }
 ]
